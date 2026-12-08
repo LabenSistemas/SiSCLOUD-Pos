@@ -1,0 +1,28 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows10.0.17763.0</TargetFramework>
+    <RootNamespace>SiSCLOUD.Pos.Desktop</RootNamespace>
+    <AssemblyName>SiSCLOUD</AssemblyName>
+    <UseWPF>true</UseWPF>
+    <EnableWindowsTargeting>true</EnableWindowsTargeting>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <ApplicationIcon>Assets\siscloud.ico</ApplicationIcon>
+    <ApplicationTitle>SiSCLOUD Point Of Sale</ApplicationTitle>
+    <Product>SiSCLOUD Point Of Sale</Product>
+    <Company>La Ben</Company>
+    <Version>1.0.0</Version>
+    <InformationalVersion>1.0.0</InformationalVersion>
+    <SatelliteResourceLanguages>es</SatelliteResourceLanguages>
+    <Description>Punto de venta de escritorio para Windows 10 o posterior.</Description>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\SiSCLOUD.Pos.Infrastructure\SiSCLOUD.Pos.Infrastructure.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="QRCoder" Version="1.6.0" />
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="Assets\siscloud.ico" />
+  </ItemGroup>
+</Project>

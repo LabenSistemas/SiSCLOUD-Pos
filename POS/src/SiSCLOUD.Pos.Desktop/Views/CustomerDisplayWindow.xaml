@@ -1,0 +1,43 @@
+<Window x:Class="SiSCLOUD.Pos.Desktop.Views.CustomerDisplayWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Pantalla cliente" Width="900" Height="600" Background="{StaticResource InkBrush}">
+    <Grid Margin="36">
+        <StackPanel VerticalAlignment="Center" HorizontalAlignment="Center">
+            <TextBlock Text="La Ben" FontSize="28" Foreground="{StaticResource CopperBrush}" HorizontalAlignment="Center"/>
+            <TextBlock Text="Gracias por venir" FontSize="42" Foreground="White" HorizontalAlignment="Center" Margin="0,8,0,0"/>
+            <TextBlock Text="{Binding ShiftBanner}" Foreground="#F6F3EE" HorizontalAlignment="Center" Margin="0,12,0,0"/>
+        </StackPanel>
+        <DockPanel>
+            <DockPanel.Style>
+                <Style TargetType="DockPanel">
+                    <Setter Property="Visibility" Value="Collapsed"/>
+                    <Style.Triggers>
+                        <DataTrigger Binding="{Binding HasItems}" Value="True">
+                            <Setter Property="Visibility" Value="Visible"/>
+                        </DataTrigger>
+                    </Style.Triggers>
+                </Style>
+            </DockPanel.Style>
+            <TextBlock DockPanel.Dock="Bottom" Text="{Binding TotalText}" FontSize="72" FontWeight="Bold" Foreground="White" HorizontalAlignment="Right"/>
+            <StackPanel DockPanel.Dock="Top">
+                <TextBlock Text="{Binding Header}" Foreground="{StaticResource CopperBrush}" FontSize="22"/>
+                <TextBlock Text="{Binding CustomerName}" Foreground="White" FontSize="28" FontWeight="SemiBold"/>
+            </StackPanel>
+            <ListBox ItemsSource="{Binding Lines}" Background="Transparent" BorderThickness="0" Foreground="White" FontSize="22" Margin="0,20">
+                <ListBox.ItemTemplate>
+                    <DataTemplate>
+                        <Grid Margin="0,6">
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="*"/>
+                                <ColumnDefinition Width="Auto"/>
+                            </Grid.ColumnDefinitions>
+                            <TextBlock Text="{Binding Title}" Foreground="White"/>
+                            <TextBlock Grid.Column="1" Text="{Binding TotalText}" Foreground="White" FontWeight="Bold"/>
+                        </Grid>
+                    </DataTemplate>
+                </ListBox.ItemTemplate>
+            </ListBox>
+        </DockPanel>
+    </Grid>
+</Window>

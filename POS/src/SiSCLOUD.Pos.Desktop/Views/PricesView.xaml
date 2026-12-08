@@ -1,0 +1,63 @@
+<UserControl x:Class="SiSCLOUD.Pos.Desktop.Views.PricesView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             Background="{StaticResource CreamBrush}">
+    <DockPanel Margin="20">
+        <StackPanel DockPanel.Dock="Top" Margin="0,0,0,12">
+            <TextBlock Text="Precios" Style="{StaticResource PageTitle}"/>
+            <TextBlock Margin="0,4,0,10" TextWrapping="Wrap" Foreground="{StaticResource MutedBrush}"
+                       Text="Cada renglón cambia el precio de venta y el costo. En porcentaje, 10 suma un 10 % y -5 resta un 5 %. En precio fijo, el número reemplaza el valor. Un renglón vacío no se toca. Sin decimales redondea al peso; con decimales deja dos."/>
+            <WrapPanel>
+                <TextBox x:Name="Search" Style="{StaticResource FieldBox}" Width="220" Margin="0,0,8,8" KeyDown="Search_KeyDown"/>
+                <ComboBox x:Name="FamilyFilter" Width="200" Height="42" Margin="0,0,8,8" FontSize="16" DisplayMemberPath="Label"/>
+                <ComboBox x:Name="SupplierFilter" Width="200" Height="42" Margin="0,0,8,8" FontSize="16" DisplayMemberPath="Label"/>
+                <ComboBox x:Name="KindFilter" Width="150" Height="42" Margin="0,0,8,8" FontSize="16" DisplayMemberPath="Label"/>
+                <ComboBox x:Name="ActiveFilter" Width="140" Height="42" Margin="0,0,8,8" FontSize="16" DisplayMemberPath="Label"/>
+                <Button Content="Listar" Style="{StaticResource PrimaryButton}" Width="110" Margin="0,0,8,8" Click="List_Click"/>
+            </WrapPanel>
+            <WrapPanel>
+                <RadioButton x:Name="PercentMode" Content="Porcentaje" IsChecked="True" GroupName="PriceMode" Margin="0,6,18,8" FontSize="16" Checked="Mode_Changed"/>
+                <RadioButton x:Name="FixedMode" Content="Precio fijo" GroupName="PriceMode" Margin="0,6,28,8" FontSize="16" Checked="Mode_Changed"/>
+                <RadioButton x:Name="CentsMode" Content="Con 2 decimales" IsChecked="True" GroupName="PriceDigits" Margin="0,6,18,8" FontSize="16" Checked="Mode_Changed"/>
+                <RadioButton x:Name="WholeMode" Content="Sin decimales" GroupName="PriceDigits" Margin="0,6,8,8" FontSize="16" Checked="Mode_Changed"/>
+            </WrapPanel>
+            <DockPanel Margin="0,2,0,0">
+                <Button DockPanel.Dock="Right" Content="Guardar" Style="{StaticResource PrimaryButton}" Width="140" Click="Save_Click"/>
+                <WrapPanel VerticalAlignment="Center">
+                    <TextBlock Text="Precio" VerticalAlignment="Center" Margin="0,0,8,8"/>
+                    <TextBox x:Name="FillPrice" Style="{StaticResource FieldBox}" Width="130" Margin="0,0,12,8"/>
+                    <TextBlock Text="Costo" VerticalAlignment="Center" Margin="0,0,8,8"/>
+                    <TextBox x:Name="FillCost" Style="{StaticResource FieldBox}" Width="130" Margin="0,0,8,8"/>
+                    <Button Content="Poner en el listado" Style="{StaticResource GhostButton}" Width="190" Margin="0,0,12,8" Click="Fill_Click"/>
+                    <TextBlock x:Name="CountText" VerticalAlignment="Center" Margin="0,0,0,8" Foreground="{StaticResource MutedBrush}"/>
+                </WrapPanel>
+            </DockPanel>
+        </StackPanel>
+        <DataGrid x:Name="Grid" RowHeight="52" CanUserAddRows="False" CanUserDeleteRows="False">
+            <DataGrid.Columns>
+                <DataGridTextColumn Header="Código" Binding="{Binding Code}" Width="90" IsReadOnly="True"/>
+                <DataGridTextColumn Header="Producto" Binding="{Binding Name}" Width="*" IsReadOnly="True"/>
+                <DataGridTextColumn Header="Familia" Binding="{Binding Family}" Width="130" IsReadOnly="True"/>
+                <DataGridTextColumn Header="Proveedor" Binding="{Binding Supplier}" Width="140" IsReadOnly="True"/>
+                <DataGridTextColumn Header="Precio" Binding="{Binding CurrentPriceText}" Width="110" IsReadOnly="True"/>
+                <DataGridTemplateColumn Header="Cambio precio" Width="140">
+                    <DataGridTemplateColumn.CellTemplate>
+                        <DataTemplate>
+                            <TextBox Text="{Binding PriceInput, UpdateSourceTrigger=PropertyChanged}" Height="36" Padding="8,4" FontSize="16" VerticalAlignment="Center" BorderBrush="{StaticResource LineBrush}" Background="White"/>
+                        </DataTemplate>
+                    </DataGridTemplateColumn.CellTemplate>
+                </DataGridTemplateColumn>
+                <DataGridTextColumn Header="Precio nuevo" Binding="{Binding NextPriceText}" Width="130" IsReadOnly="True"/>
+                <DataGridTextColumn Header="Costo" Binding="{Binding CurrentCostText}" Width="110" IsReadOnly="True"/>
+                <DataGridTemplateColumn Header="Cambio costo" Width="140">
+                    <DataGridTemplateColumn.CellTemplate>
+                        <DataTemplate>
+                            <TextBox Text="{Binding CostInput, UpdateSourceTrigger=PropertyChanged}" Height="36" Padding="8,4" FontSize="16" VerticalAlignment="Center" BorderBrush="{StaticResource LineBrush}" Background="White"/>
+                        </DataTemplate>
+                    </DataGridTemplateColumn.CellTemplate>
+                </DataGridTemplateColumn>
+                <DataGridTextColumn Header="Costo nuevo" Binding="{Binding NextCostText}" Width="130" IsReadOnly="True"/>
+            </DataGrid.Columns>
+        </DataGrid>
+    </DockPanel>
+</UserControl>

@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/SiSCLOUD.Pos.Desktop/SiSCLOUD.Pos.Desktop.csproj" />
+    <Project Path="src/SiSCLOUD.Pos.Domain/SiSCLOUD.Pos.Domain.csproj" />
+    <Project Path="src/SiSCLOUD.Pos.Infrastructure/SiSCLOUD.Pos.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/SiSCLOUD.Pos.Tests/SiSCLOUD.Pos.Tests.csproj" />
+  </Folder>
+</Solution>

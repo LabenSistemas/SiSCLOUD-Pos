@@ -1,0 +1,39 @@
+<UserControl x:Class="SiSCLOUD.Pos.Desktop.Views.ReportsView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             Background="{StaticResource CreamBrush}">
+    <DockPanel Margin="20">
+        <DockPanel DockPanel.Dock="Top" Margin="0,0,0,12">
+            <StackPanel DockPanel.Dock="Right" Orientation="Horizontal">
+                <Button Content="Reimprimir" Style="{StaticResource GhostButton}" Width="120" Click="Print_Click"/>
+                <Button Content="Anular" Style="{StaticResource DangerButton}" Width="110" Margin="8,0,0,0" Click="Void_Click"/>
+                <Button Content="Devolver" Style="{StaticResource GhostButton}" Width="120" Margin="8,0,0,0" Click="Refund_Click"/>
+            </StackPanel>
+            <StackPanel Orientation="Horizontal">
+                <TextBlock Text="Día" Style="{StaticResource FieldLabel}" VerticalAlignment="Center" Margin="0,0,8,0"/>
+                <DatePicker x:Name="Day" Width="180" SelectedDateChanged="Day_Changed"/>
+                <TextBlock x:Name="Cards" Margin="16,0,0,0" VerticalAlignment="Center" FontSize="16"/>
+            </StackPanel>
+        </DockPanel>
+        <Grid>
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="1.4*"/>
+                <ColumnDefinition Width="*"/>
+            </Grid.ColumnDefinitions>
+            <DataGrid x:Name="Sales" Margin="0,0,12,0">
+                <DataGrid.Columns>
+                    <DataGridTextColumn Header="Ticket" Binding="{Binding Number}" Width="140"/>
+                    <DataGridTextColumn Header="Hora" Binding="{Binding When, StringFormat=HH:mm}" Width="70"/>
+                    <DataGridTextColumn Header="Cliente" Binding="{Binding Customer}" Width="*"/>
+                    <DataGridTextColumn Header="Dónde" Binding="{Binding Table}" Width="110"/>
+                    <DataGridTextColumn Header="Total" Binding="{Binding Total, StringFormat={}{0:C}}" Width="110"/>
+                    <DataGridTextColumn Header="Estado" Binding="{Binding Status}" Width="100"/>
+                </DataGrid.Columns>
+            </DataGrid>
+            <DockPanel Grid.Column="1">
+                <TextBlock DockPanel.Dock="Top" Text="Medios de pago y productos" Style="{StaticResource FieldLabel}"/>
+                <ListBox x:Name="Side" BorderThickness="0" Background="Transparent"/>
+            </DockPanel>
+        </Grid>
+    </DockPanel>
+</UserControl>

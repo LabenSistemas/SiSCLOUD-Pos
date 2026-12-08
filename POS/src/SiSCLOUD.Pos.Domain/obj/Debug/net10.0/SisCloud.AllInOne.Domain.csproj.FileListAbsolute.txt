@@ -1,0 +1,15 @@
+D:\LaBen\SiSCLOUD POS\POS\src\SisCloud.AllInOne.Domain\bin\Debug\net10.0\SisCloud.AllInOne.Domain.deps.json
+D:\LaBen\SiSCLOUD POS\POS\src\SisCloud.AllInOne.Domain\bin\Debug\net10.0\SisCloud.AllInOne.Domain.dll
+D:\LaBen\SiSCLOUD POS\POS\src\SisCloud.AllInOne.Domain\bin\Debug\net10.0\SisCloud.AllInOne.Domain.pdb
+D:\LaBen\SiSCLOUD POS\POS\src\SisCloud.AllInOne.Domain\obj\Debug\net10.0\SisCloud.AllInOne.Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\LaBen\SiSCLOUD POS\POS\src\SisCloud.AllInOne.Domain\obj\Debug\net10.0\SisCloud.AllInOne.Domain.AssemblyInfoInputs.cache
+D:\LaBen\SiSCLOUD POS\POS\src\SisCloud.AllInOne.Domain\obj\Debug\net10.0\SisCloud.AllInOne.Domain.AssemblyInfo.cs
+D:\LaBen\SiSCLOUD POS\POS\src\SisCloud.AllInOne.Domain\obj\Debug\net10.0\SisCloud.AllInOne.Domain.csproj.CoreCompileInputs.cache
+D:\LaBen\SiSCLOUD POS\POS\src\SisCloud.AllInOne.Domain\obj\Debug\net10.0\SisCloud.AllInOne.Domain.dll
+D:\LaBen\SiSCLOUD POS\POS\src\SisCloud.AllInOne.Domain\obj\Debug\net10.0\refint\SisCloud.AllInOne.Domain.dll
+D:\LaBen\SiSCLOUD POS\POS\src\SisCloud.AllInOne.Domain\obj\Debug\net10.0\SisCloud.AllInOne.Domain.pdb
+D:\LaBen\SiSCLOUD POS\POS\src\SisCloud.AllInOne.Domain\obj\Debug\net10.0\ref\SisCloud.AllInOne.Domain.dll
+D:\LaBen\SiSCLOUD POS\POS\src\SisCloud.AllInOne.Domain\obj\Debug\net10.0\SisCloud.AllInOne.Domain.sourcelink.json
+C:\Users\LuchoCroft\AppData\Local\Temp\siscloud-check\SisCloud.AllInOne.Domain.deps.json
+C:\Users\LuchoCroft\AppData\Local\Temp\siscloud-check\SisCloud.AllInOne.Domain.dll
+C:\Users\LuchoCroft\AppData\Local\Temp\siscloud-check\SisCloud.AllInOne.Domain.pdb

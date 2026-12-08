@@ -1,0 +1,185 @@
+:root {
+    color: #102033;
+    background: #F6F3EE;
+    font-family: "Segoe UI", system-ui, sans-serif;
+    font-size: 16px;
+}
+
+* { box-sizing: border-box; }
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    background: #F6F3EE;
+}
+
+button, input { font: inherit; }
+
+#app { min-height: 100vh; }
+
+.screen { max-width: 720px; margin: 0 auto; min-height: 100vh; }
+
+.bar {
+    position: sticky;
+    top: 0;
+    z-index: 2;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    min-height: 60px;
+    padding: calc(10px + env(safe-area-inset-top)) 16px 10px;
+    background: #102033;
+    color: white;
+}
+
+.bar .title { flex: 1; min-width: 0; }
+.bar h1 { margin: 0; font-size: 18px; font-weight: 600; }
+.bar .who { margin: 0; font-size: 12px; color: #E6DFD4; }
+
+.bar button, .ghost, .primary, .danger {
+    border: 0;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.bar button {
+    background: transparent;
+    color: white;
+    min-height: 40px;
+    padding: 0 8px;
+}
+
+.pad { padding: 16px 16px calc(24px + env(safe-area-inset-bottom)); }
+
+.banner {
+    margin: 0 0 12px;
+    padding: 12px 14px;
+    border-radius: 10px;
+    background: #F8E6E6;
+    color: #9F2D2D;
+}
+
+.field { display: flex; flex-direction: column; gap: 6px; margin-bottom: 14px; }
+.field span { font-size: 13px; font-weight: 600; color: #5C6670; }
+
+input[type="text"], input[type="password"], input[type="search"] {
+    width: 100%;
+    height: 48px;
+    padding: 0 14px;
+    border: 1px solid #E6DFD4;
+    border-radius: 10px;
+    background: white;
+}
+
+.primary, .ghost {
+    min-height: 52px;
+    padding: 0 16px;
+    font-weight: 600;
+}
+
+.primary { width: 100%; background: #E07A3D; color: white; }
+.primary:disabled { opacity: 0.45; }
+
+.login { padding-top: 48px; }
+.login h1 { margin: 0 0 6px; font-size: 28px; }
+.brand { margin: 0; color: #E07A3D; font-size: 13px; font-weight: 700; letter-spacing: 0.04em; }
+.hint { color: #5C6670; margin: 0 0 22px; }
+
+.zones { display: flex; flex-direction: column; gap: 18px; }
+.zones h2 { margin: 0 0 8px; font-size: 13px; color: #5C6670; }
+
+.tables { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+
+.table {
+    min-height: 96px;
+    padding: 12px;
+    border: 0;
+    border-radius: 14px;
+    background: white;
+    text-align: left;
+    box-shadow: 0 1px 0 #E6DFD4;
+}
+
+.table strong { display: block; font-size: 18px; }
+.table small { display: block; color: #5C6670; }
+.pill {
+    display: inline-block;
+    margin-top: 8px;
+    padding: 2px 8px;
+    border-radius: 999px;
+    font-size: 12px;
+    font-weight: 700;
+}
+.free { background: #E5F2EE; color: #2F6F5E; }
+.busy { background: #FDE8D8; color: #A34B16; }
+.bill { background: #E4F0F4; color: #1F6F8B; }
+
+.lines { display: flex; flex-direction: column; gap: 8px; margin-bottom: 16px; }
+.line {
+    display: grid;
+    grid-template-columns: auto 1fr auto;
+    gap: 8px;
+    align-items: center;
+    padding: 10px 12px;
+    background: white;
+    border-radius: 12px;
+}
+.line b { display: block; }
+.muted { color: #5C6670; font-size: 13px; }
+.sent { color: #2F6F5E; font-size: 12px; font-weight: 700; }
+.qty {
+    width: 36px;
+    height: 36px;
+    border: 0;
+    border-radius: 8px;
+    background: #F6F3EE;
+}
+
+.chips { display: flex; gap: 8px; overflow-x: auto; padding-bottom: 10px; }
+.chip {
+    flex: 0 0 auto;
+    height: 38px;
+    padding: 0 14px;
+    border: 1px solid #E6DFD4;
+    border-radius: 999px;
+    background: white;
+}
+.chip.on { background: #102033; color: white; border-color: #102033; }
+
+.products { display: flex; flex-direction: column; gap: 8px; padding-bottom: 88px; }
+.product {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    width: 100%;
+    min-height: 64px;
+    padding: 10px 12px;
+    border: 0;
+    border-radius: 12px;
+    background: white;
+    text-align: left;
+}
+.swatch { width: 8px; align-self: stretch; border-radius: 8px; background: #1F6F8B; }
+.product span { flex: 1; }
+.product strong { display: block; }
+.product em { font-style: normal; font-weight: 700; }
+
+.footer {
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    padding: 10px 16px calc(10px + env(safe-area-inset-bottom));
+    background: #F6F3EE;
+}
+.footer .primary { max-width: 688px; margin: 0 auto; display: block; }
+
+.ticket {
+    margin: 0;
+    padding: 16px;
+    background: white;
+    border-radius: 12px;
+    white-space: pre-wrap;
+    font-family: Consolas, "Courier New", monospace;
+    font-size: 14px;
+}

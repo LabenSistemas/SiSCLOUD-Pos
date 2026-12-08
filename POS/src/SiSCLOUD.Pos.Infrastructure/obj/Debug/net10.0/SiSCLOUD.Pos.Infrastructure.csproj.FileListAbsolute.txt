@@ -1,0 +1,30 @@
+D:\LaBen\SiSCLOUD POS\POS\src\SiSCLOUD.Pos.Infrastructure\bin\Debug\net10.0\SiSCLOUD.Pos.Infrastructure.deps.json
+D:\LaBen\SiSCLOUD POS\POS\src\SiSCLOUD.Pos.Infrastructure\bin\Debug\net10.0\SiSCLOUD.Pos.Infrastructure.runtimeconfig.json
+D:\LaBen\SiSCLOUD POS\POS\src\SiSCLOUD.Pos.Infrastructure\bin\Debug\net10.0\SiSCLOUD.Pos.Infrastructure.dll
+D:\LaBen\SiSCLOUD POS\POS\src\SiSCLOUD.Pos.Infrastructure\bin\Debug\net10.0\SiSCLOUD.Pos.Infrastructure.pdb
+D:\LaBen\SiSCLOUD POS\POS\src\SiSCLOUD.Pos.Infrastructure\bin\Debug\net10.0\SiSCLOUD.Pos.Domain.dll
+D:\LaBen\SiSCLOUD POS\POS\src\SiSCLOUD.Pos.Infrastructure\bin\Debug\net10.0\SiSCLOUD.Pos.Domain.pdb
+D:\LaBen\SiSCLOUD POS\POS\src\SiSCLOUD.Pos.Infrastructure\obj\Debug\net10.0\SiSCLOUD.Pos.Infrastructure.csproj.AssemblyReference.cache
+D:\LaBen\SiSCLOUD POS\POS\src\SiSCLOUD.Pos.Infrastructure\obj\Debug\net10.0\SiSCLOUD.Pos.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+D:\LaBen\SiSCLOUD POS\POS\src\SiSCLOUD.Pos.Infrastructure\obj\Debug\net10.0\SiSCLOUD.Pos.Infrastructure.AssemblyInfoInputs.cache
+D:\LaBen\SiSCLOUD POS\POS\src\SiSCLOUD.Pos.Infrastructure\obj\Debug\net10.0\SiSCLOUD.Pos.Infrastructure.AssemblyInfo.cs
+D:\LaBen\SiSCLOUD POS\POS\src\SiSCLOUD.Pos.Infrastructure\obj\Debug\net10.0\SiSCLOUD.Pos.Infrastructure.csproj.CoreCompileInputs.cache
+D:\LaBen\SiSCLOUD POS\POS\src\SiSCLOUD.Pos.Infrastructure\obj\Debug\net10.0\SiSCLOUD.Pos.Infrastructure.sourcelink.json
+D:\LaBen\SiSCLOUD POS\POS\src\SiSCLOUD.Pos.Infrastructure\obj\Debug\net10.0\SiSCLOUD.214C3AF0.Up2Date
+D:\LaBen\SiSCLOUD POS\POS\src\SiSCLOUD.Pos.Infrastructure\obj\Debug\net10.0\SiSCLOUD.Pos.Infrastructure.dll
+D:\LaBen\SiSCLOUD POS\POS\src\SiSCLOUD.Pos.Infrastructure\obj\Debug\net10.0\refint\SiSCLOUD.Pos.Infrastructure.dll
+D:\LaBen\SiSCLOUD POS\POS\src\SiSCLOUD.Pos.Infrastructure\obj\Debug\net10.0\SiSCLOUD.Pos.Infrastructure.pdb
+D:\LaBen\SiSCLOUD POS\POS\src\SiSCLOUD.Pos.Infrastructure\obj\Debug\net10.0\SiSCLOUD.Pos.Infrastructure.genruntimeconfig.cache
+D:\LaBen\SiSCLOUD POS\POS\src\SiSCLOUD.Pos.Infrastructure\obj\Debug\net10.0\ref\SiSCLOUD.Pos.Infrastructure.dll
+C:\Users\LuchoCroft\AppData\Local\Temp\siscloud-check\SiSCLOUD.Pos.Infrastructure.deps.json
+C:\Users\LuchoCroft\AppData\Local\Temp\siscloud-check\SiSCLOUD.Pos.Infrastructure.runtimeconfig.json
+C:\Users\LuchoCroft\AppData\Local\Temp\siscloud-check\SiSCLOUD.Pos.Infrastructure.dll
+C:\Users\LuchoCroft\AppData\Local\Temp\siscloud-check\SiSCLOUD.Pos.Infrastructure.pdb
+C:\Users\LuchoCroft\AppData\Local\Temp\siscloud-tests\SiSCLOUD.Pos.Infrastructure.deps.json
+C:\Users\LuchoCroft\AppData\Local\Temp\siscloud-tests\SiSCLOUD.Pos.Infrastructure.runtimeconfig.json
+C:\Users\LuchoCroft\AppData\Local\Temp\siscloud-tests\SiSCLOUD.Pos.Infrastructure.dll
+C:\Users\LuchoCroft\AppData\Local\Temp\siscloud-tests\SiSCLOUD.Pos.Infrastructure.pdb
+C:\Users\LuchoCroft\AppData\Local\Temp\siscloud-comanda-check\SiSCLOUD.Pos.Infrastructure.deps.json
+C:\Users\LuchoCroft\AppData\Local\Temp\siscloud-comanda-check\SiSCLOUD.Pos.Infrastructure.runtimeconfig.json
+C:\Users\LuchoCroft\AppData\Local\Temp\siscloud-comanda-check\SiSCLOUD.Pos.Infrastructure.dll
+C:\Users\LuchoCroft\AppData\Local\Temp\siscloud-comanda-check\SiSCLOUD.Pos.Infrastructure.pdb

@@ -1,0 +1,22 @@
+D:\LaBen\SiSCLOUD POS\POS\src\SisCloud.AllInOne.Infrastructure\bin\Debug\net10.0\SisCloud.AllInOne.Infrastructure.deps.json
+D:\LaBen\SiSCLOUD POS\POS\src\SisCloud.AllInOne.Infrastructure\bin\Debug\net10.0\SisCloud.AllInOne.Infrastructure.runtimeconfig.json
+D:\LaBen\SiSCLOUD POS\POS\src\SisCloud.AllInOne.Infrastructure\bin\Debug\net10.0\SisCloud.AllInOne.Infrastructure.dll
+D:\LaBen\SiSCLOUD POS\POS\src\SisCloud.AllInOne.Infrastructure\bin\Debug\net10.0\SisCloud.AllInOne.Infrastructure.pdb
+D:\LaBen\SiSCLOUD POS\POS\src\SisCloud.AllInOne.Infrastructure\bin\Debug\net10.0\SisCloud.AllInOne.Domain.dll
+D:\LaBen\SiSCLOUD POS\POS\src\SisCloud.AllInOne.Infrastructure\bin\Debug\net10.0\SisCloud.AllInOne.Domain.pdb
+D:\LaBen\SiSCLOUD POS\POS\src\SisCloud.AllInOne.Infrastructure\obj\Debug\net10.0\SisCloud.AllInOne.Infrastructure.csproj.AssemblyReference.cache
+D:\LaBen\SiSCLOUD POS\POS\src\SisCloud.AllInOne.Infrastructure\obj\Debug\net10.0\SisCloud.AllInOne.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+D:\LaBen\SiSCLOUD POS\POS\src\SisCloud.AllInOne.Infrastructure\obj\Debug\net10.0\SisCloud.AllInOne.Infrastructure.AssemblyInfoInputs.cache
+D:\LaBen\SiSCLOUD POS\POS\src\SisCloud.AllInOne.Infrastructure\obj\Debug\net10.0\SisCloud.AllInOne.Infrastructure.AssemblyInfo.cs
+D:\LaBen\SiSCLOUD POS\POS\src\SisCloud.AllInOne.Infrastructure\obj\Debug\net10.0\SisCloud.AllInOne.Infrastructure.csproj.CoreCompileInputs.cache
+D:\LaBen\SiSCLOUD POS\POS\src\SisCloud.AllInOne.Infrastructure\obj\Debug\net10.0\SisCloud.4A1A0EF8.Up2Date
+D:\LaBen\SiSCLOUD POS\POS\src\SisCloud.AllInOne.Infrastructure\obj\Debug\net10.0\SisCloud.AllInOne.Infrastructure.dll
+D:\LaBen\SiSCLOUD POS\POS\src\SisCloud.AllInOne.Infrastructure\obj\Debug\net10.0\refint\SisCloud.AllInOne.Infrastructure.dll
+D:\LaBen\SiSCLOUD POS\POS\src\SisCloud.AllInOne.Infrastructure\obj\Debug\net10.0\SisCloud.AllInOne.Infrastructure.pdb
+D:\LaBen\SiSCLOUD POS\POS\src\SisCloud.AllInOne.Infrastructure\obj\Debug\net10.0\SisCloud.AllInOne.Infrastructure.genruntimeconfig.cache
+D:\LaBen\SiSCLOUD POS\POS\src\SisCloud.AllInOne.Infrastructure\obj\Debug\net10.0\ref\SisCloud.AllInOne.Infrastructure.dll
+D:\LaBen\SiSCLOUD POS\POS\src\SisCloud.AllInOne.Infrastructure\obj\Debug\net10.0\SisCloud.AllInOne.Infrastructure.sourcelink.json
+C:\Users\LuchoCroft\AppData\Local\Temp\siscloud-check\SisCloud.AllInOne.Infrastructure.deps.json
+C:\Users\LuchoCroft\AppData\Local\Temp\siscloud-check\SisCloud.AllInOne.Infrastructure.runtimeconfig.json
+C:\Users\LuchoCroft\AppData\Local\Temp\siscloud-check\SisCloud.AllInOne.Infrastructure.dll
+C:\Users\LuchoCroft\AppData\Local\Temp\siscloud-check\SisCloud.AllInOne.Infrastructure.pdb

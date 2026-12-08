@@ -1,0 +1,162 @@
+<UserControl x:Class="SiSCLOUD.Pos.Desktop.Views.SaleView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             Background="{StaticResource CreamBrush}"
+             VerticalAlignment="Stretch" HorizontalAlignment="Stretch"
+             VerticalContentAlignment="Stretch" HorizontalContentAlignment="Stretch">
+    <Grid Margin="16">
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="210"/>
+            <ColumnDefinition Width="*"/>
+            <ColumnDefinition Width="430"/>
+        </Grid.ColumnDefinitions>
+        <Grid Grid.Column="0">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="*"/>
+            </Grid.RowDefinitions>
+            <TextBlock Grid.Row="0" Text="FAMILIAS" Style="{StaticResource FieldLabel}"/>
+            <ScrollViewer Grid.Row="1" VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Disabled"
+                          VerticalAlignment="Stretch" PanningMode="VerticalOnly">
+                <ItemsControl ItemsSource="{Binding Families}">
+                    <ItemsControl.ItemTemplate>
+                        <DataTemplate>
+                            <Button Margin="0,0,0,8" Height="48" HorizontalContentAlignment="Left" Padding="14,0"
+                                    Content="{Binding Name}"
+                                    Command="{Binding DataContext.SelectFamilyCommand, RelativeSource={RelativeSource AncestorType=UserControl}}"
+                                    CommandParameter="{Binding}">
+                                <Button.Style>
+                                    <Style TargetType="Button" BasedOn="{StaticResource GhostButton}">
+                                        <Style.Triggers>
+                                            <DataTrigger Binding="{Binding IsSelected}" Value="True">
+                                                <Setter Property="Background" Value="{StaticResource InkBrush}"/>
+                                                <Setter Property="Foreground" Value="White"/>
+                                            </DataTrigger>
+                                        </Style.Triggers>
+                                    </Style>
+                                </Button.Style>
+                            </Button>
+                        </DataTemplate>
+                    </ItemsControl.ItemTemplate>
+                </ItemsControl>
+            </ScrollViewer>
+        </Grid>
+        <DockPanel Grid.Column="1" Margin="16,0">
+            <Grid DockPanel.Dock="Top" Margin="0,0,0,12">
+                <TextBox x:Name="SearchBox" Style="{StaticResource SearchBox}"
+                         Text="{Binding SearchText, UpdateSourceTrigger=PropertyChanged}"
+                         KeyDown="SearchBox_KeyDown"/>
+                <TextBlock Text="Buscar por descripción, código o escanee el código de barras"
+                           IsHitTestVisible="False" VerticalAlignment="Center" Margin="14,0,12,0"
+                           Foreground="{StaticResource MutedBrush}" FontSize="15" TextTrimming="CharacterEllipsis">
+                    <TextBlock.Style>
+                        <Style TargetType="TextBlock">
+                            <Setter Property="Visibility" Value="Collapsed"/>
+                            <Style.Triggers>
+                                <DataTrigger Binding="{Binding Text, ElementName=SearchBox}" Value="">
+                                    <Setter Property="Visibility" Value="Visible"/>
+                                </DataTrigger>
+                            </Style.Triggers>
+                        </Style>
+                    </TextBlock.Style>
+                </TextBlock>
+            </Grid>
+            <ScrollViewer VerticalScrollBarVisibility="Auto">
+                <ItemsControl ItemsSource="{Binding Products}">
+                    <ItemsControl.ItemsPanel>
+                        <ItemsPanelTemplate>
+                            <WrapPanel/>
+                        </ItemsPanelTemplate>
+                    </ItemsControl.ItemsPanel>
+                    <ItemsControl.ItemTemplate>
+                        <DataTemplate>
+                            <Button Style="{StaticResource TileButton}" Width="168" Height="120" Margin="0,0,12,12"
+                                    Background="{Binding Color, Converter={StaticResource HexBrush}}"
+                                    Command="{Binding DataContext.AddProductCommand, RelativeSource={RelativeSource AncestorType=UserControl}}"
+                                    CommandParameter="{Binding}">
+                                <StackPanel>
+                                    <TextBlock Text="{Binding Code}" Foreground="#F3EDE4" FontSize="12" Margin="0,0,0,2"/>
+                                    <TextBlock Text="{Binding Name}" TextWrapping="Wrap" FontWeight="SemiBold" Foreground="White" FontSize="15" MaxHeight="40"/>
+                                    <TextBlock Text="{Binding PriceText}" Foreground="White" FontSize="18" FontWeight="Bold" Margin="0,6,0,0"/>
+                                </StackPanel>
+                            </Button>
+                        </DataTemplate>
+                    </ItemsControl.ItemTemplate>
+                </ItemsControl>
+            </ScrollViewer>
+        </DockPanel>
+        <Border Grid.Column="2" Background="White" CornerRadius="16" Padding="16">
+            <DockPanel>
+                <StackPanel DockPanel.Dock="Top">
+                    <TextBlock Text="{Binding Header}" FontSize="22" FontWeight="SemiBold"/>
+                    <TextBlock Text="{Binding CustomerName}" Foreground="{StaticResource MutedBrush}" Margin="0,2,0,0"/>
+                    <TextBlock Text="{Binding ShiftBanner}" Foreground="{StaticResource CopperBrush}" FontWeight="SemiBold" Margin="0,6,0,0"/>
+                    <Button Content="Abrir caja" Margin="0,8,0,0" HorizontalAlignment="Left" Width="140" Command="{Binding OpenCashCommand}">
+                        <Button.Style>
+                            <Style TargetType="Button" BasedOn="{StaticResource SageButton}">
+                                <Setter Property="Visibility" Value="Collapsed"/>
+                                <Style.Triggers>
+                                    <DataTrigger Binding="{Binding CashClosed}" Value="True">
+                                        <Setter Property="Visibility" Value="Visible"/>
+                                    </DataTrigger>
+                                </Style.Triggers>
+                            </Style>
+                        </Button.Style>
+                    </Button>
+                </StackPanel>
+                <StackPanel DockPanel.Dock="Bottom">
+                    <ItemsControl ItemsSource="{Binding Parked}" Margin="0,0,0,8">
+                        <ItemsControl.ItemTemplate>
+                            <DataTemplate>
+                                <Button Content="{Binding Label}" HorizontalContentAlignment="Left" Margin="0,0,0,4" Height="36"
+                                        Style="{StaticResource GhostButton}"
+                                        Command="{Binding DataContext.RecallCommand, RelativeSource={RelativeSource AncestorType=UserControl}}"
+                                        CommandParameter="{Binding}"/>
+                            </DataTemplate>
+                        </ItemsControl.ItemTemplate>
+                    </ItemsControl>
+                    <TextBlock Text="{Binding SubtotalText}" HorizontalAlignment="Right" Foreground="{StaticResource MutedBrush}"/>
+                    <TextBlock Text="{Binding VatText}" HorizontalAlignment="Right" Foreground="{StaticResource MutedBrush}"/>
+                    <TextBlock Text="{Binding TotalText}" FontSize="40" FontWeight="Bold" HorizontalAlignment="Right"/>
+                    <Button Content="Cobrar   F12" Style="{StaticResource PrimaryButton}" Height="58" FontSize="20" Margin="0,8,0,8" Command="{Binding PayCommand}"/>
+                    <UniformGrid Columns="4" Rows="2">
+                        <Button Content="+ cant" Style="{StaticResource GhostButton}" Margin="2" Command="{Binding PlusCommand}"/>
+                        <Button Content="− cant" Style="{StaticResource GhostButton}" Margin="2" Command="{Binding MinusCommand}"/>
+                        <Button Content="Quitar" Style="{StaticResource DangerButton}" Margin="2" Command="{Binding RemoveCommand}"/>
+                        <Button Content="Cliente" Style="{StaticResource GhostButton}" Margin="2" Command="{Binding CustomerCommand}"/>
+                        <Button Content="Dto" Style="{StaticResource GhostButton}" Margin="2" Command="{Binding DiscountCommand}"/>
+                        <Button Content="Nota" Style="{StaticResource GhostButton}" Margin="2" Command="{Binding NoteCommand}"/>
+                        <Button Content="Comanda" Style="{StaticResource GhostButton}" Margin="2" Command="{Binding KitchenCommand}"/>
+                        <Button Content="Espera" Style="{StaticResource GhostButton}" Margin="2" Command="{Binding ParkCommand}"/>
+                    </UniformGrid>
+                    <Button Content="Cancelar ticket" Style="{StaticResource DangerButton}" Margin="2,6,2,0" Command="{Binding CancelCommand}"/>
+                </StackPanel>
+                <ListBox ItemsSource="{Binding Lines}" SelectedItem="{Binding SelectedLine}" BorderThickness="0" Margin="0,12"
+                         Background="Transparent" FontSize="15" HorizontalContentAlignment="Stretch">
+                    <ListBox.ItemContainerStyle>
+                        <Style TargetType="ListBoxItem">
+                            <Setter Property="HorizontalContentAlignment" Value="Stretch"/>
+                            <Setter Property="Padding" Value="2,0"/>
+                        </Style>
+                    </ListBox.ItemContainerStyle>
+                    <ListBox.ItemTemplate>
+                        <DataTemplate>
+                            <Grid Margin="0,4">
+                                <Grid.ColumnDefinitions>
+                                    <ColumnDefinition Width="*"/>
+                                    <ColumnDefinition Width="Auto"/>
+                                </Grid.ColumnDefinitions>
+                                <StackPanel Margin="0,0,12,0">
+                                    <TextBlock Text="{Binding Title}" FontWeight="SemiBold"/>
+                                    <TextBlock Text="{Binding Detail}" Foreground="{StaticResource MutedBrush}" FontSize="13"/>
+                                </StackPanel>
+                                <TextBlock Grid.Column="1" Text="{Binding TotalText}" FontWeight="Bold"
+                                           HorizontalAlignment="Right" VerticalAlignment="Center"/>
+                            </Grid>
+                        </DataTemplate>
+                    </ListBox.ItemTemplate>
+                </ListBox>
+            </DockPanel>
+        </Border>
+    </Grid>
+</UserControl>

@@ -1,0 +1,49 @@
+<UserControl x:Class="SiSCLOUD.Pos.Desktop.Views.SettingsView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             Background="{StaticResource CreamBrush}">
+    <ScrollViewer VerticalScrollBarVisibility="Auto">
+        <StackPanel Margin="20" MaxWidth="760" HorizontalAlignment="Left">
+            <TextBlock Text="Configuración" Style="{StaticResource PageTitle}"/>
+            <TextBlock Text="Los cambios de empresa y de caja quedan en SQL Server." Foreground="{StaticResource MutedBrush}" Margin="0,4,0,12"/>
+            <TextBlock Text="Nombre de fantasía" Style="{StaticResource FieldLabel}"/>
+            <TextBox x:Name="Trade" Style="{StaticResource FieldBox}"/>
+            <TextBlock Text="Razón social" Style="{StaticResource FieldLabel}" Margin="0,10,0,6"/>
+            <TextBox x:Name="Legal" Style="{StaticResource FieldBox}"/>
+            <TextBlock Text="CUIT" Style="{StaticResource FieldLabel}" Margin="0,10,0,6"/>
+            <TextBox x:Name="Cuit" Style="{StaticResource FieldBox}"/>
+            <TextBlock Text="Dirección" Style="{StaticResource FieldLabel}" Margin="0,10,0,6"/>
+            <TextBox x:Name="Address" Style="{StaticResource FieldBox}"/>
+            <TextBlock Text="Ciudad" Style="{StaticResource FieldLabel}" Margin="0,10,0,6"/>
+            <TextBox x:Name="City" Style="{StaticResource FieldBox}"/>
+            <TextBlock Text="Teléfono" Style="{StaticResource FieldLabel}" Margin="0,10,0,6"/>
+            <TextBox x:Name="Phone" Style="{StaticResource FieldBox}"/>
+            <TextBlock Text="Pie del ticket" Style="{StaticResource FieldLabel}" Margin="0,10,0,6"/>
+            <TextBox x:Name="Footer" Style="{StaticResource FieldBox}"/>
+            <CheckBox x:Name="UseTables" Content="Usar mesas" Margin="0,12,0,0"/>
+            <TextBlock Text="Cantidad de mesas" Style="{StaticResource FieldLabel}" Margin="0,10,0,6"/>
+            <TextBox x:Name="TableCount" Style="{StaticResource FieldBox}" Width="120" HorizontalAlignment="Left"/>
+            <TextBlock Text="Nombre de esta caja" Style="{StaticResource FieldLabel}" Margin="0,16,0,6"/>
+            <TextBox x:Name="Terminal" Style="{StaticResource FieldBox}"/>
+            <TextBlock Text="Tope de descuento de la caja %" Style="{StaticResource FieldLabel}" Margin="0,10,0,6"/>
+            <TextBox x:Name="Cap" Style="{StaticResource FieldBox}" Width="120" HorizontalAlignment="Left"/>
+            <CheckBox x:Name="PriceEdit" Content="Se puede cambiar el precio durante la venta" Margin="0,10,0,0"/>
+            <CheckBox x:Name="QtyEdit" Content="Se puede cambiar la cantidad" Margin="0,6,0,0"/>
+            <CheckBox x:Name="GroupLines" Content="Agrupar el mismo producto en una línea" Margin="0,6,0,0"/>
+            <Button Content="Guardar comercio y caja" Style="{StaticResource PrimaryButton}" HorizontalAlignment="Left" Width="240" Margin="0,16,0,20" Click="Save_Click"/>
+            <TextBlock Text="Usuarios" Style="{StaticResource PageTitle}" FontSize="22"/>
+            <DataGrid x:Name="Users" Height="180" Margin="0,8,0,8">
+                <DataGrid.Columns>
+                    <DataGridTextColumn Header="Usuario" Binding="{Binding Username}" Width="140"/>
+                    <DataGridTextColumn Header="Nombre" Binding="{Binding DisplayName}" Width="*"/>
+                    <DataGridTextColumn Header="Rol" Binding="{Binding Role}" Width="140"/>
+                    <DataGridTextColumn Header="Activo" Binding="{Binding IsActive}" Width="80"/>
+                </DataGrid.Columns>
+            </DataGrid>
+            <StackPanel Orientation="Horizontal">
+                <Button Content="Nuevo usuario" Style="{StaticResource GhostButton}" Width="150" Click="User_Click"/>
+                <Button Content="Cambiar mi clave" Style="{StaticResource GhostButton}" Width="170" Margin="8,0,0,0" Click="Password_Click"/>
+            </StackPanel>
+        </StackPanel>
+    </ScrollViewer>
+</UserControl>

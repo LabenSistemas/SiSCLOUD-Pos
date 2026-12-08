@@ -1,0 +1,21 @@
+D:\LaBen\SiSCLOUD POS\POS\src\SiSCLOUD.Pos.Domain\bin\Debug\net10.0\SiSCLOUD.Pos.Domain.deps.json
+D:\LaBen\SiSCLOUD POS\POS\src\SiSCLOUD.Pos.Domain\bin\Debug\net10.0\SiSCLOUD.Pos.Domain.dll
+D:\LaBen\SiSCLOUD POS\POS\src\SiSCLOUD.Pos.Domain\bin\Debug\net10.0\SiSCLOUD.Pos.Domain.pdb
+D:\LaBen\SiSCLOUD POS\POS\src\SiSCLOUD.Pos.Domain\obj\Debug\net10.0\SiSCLOUD.Pos.Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\LaBen\SiSCLOUD POS\POS\src\SiSCLOUD.Pos.Domain\obj\Debug\net10.0\SiSCLOUD.Pos.Domain.AssemblyInfoInputs.cache
+D:\LaBen\SiSCLOUD POS\POS\src\SiSCLOUD.Pos.Domain\obj\Debug\net10.0\SiSCLOUD.Pos.Domain.AssemblyInfo.cs
+D:\LaBen\SiSCLOUD POS\POS\src\SiSCLOUD.Pos.Domain\obj\Debug\net10.0\SiSCLOUD.Pos.Domain.csproj.CoreCompileInputs.cache
+D:\LaBen\SiSCLOUD POS\POS\src\SiSCLOUD.Pos.Domain\obj\Debug\net10.0\SiSCLOUD.Pos.Domain.sourcelink.json
+D:\LaBen\SiSCLOUD POS\POS\src\SiSCLOUD.Pos.Domain\obj\Debug\net10.0\SiSCLOUD.Pos.Domain.dll
+D:\LaBen\SiSCLOUD POS\POS\src\SiSCLOUD.Pos.Domain\obj\Debug\net10.0\refint\SiSCLOUD.Pos.Domain.dll
+D:\LaBen\SiSCLOUD POS\POS\src\SiSCLOUD.Pos.Domain\obj\Debug\net10.0\SiSCLOUD.Pos.Domain.pdb
+D:\LaBen\SiSCLOUD POS\POS\src\SiSCLOUD.Pos.Domain\obj\Debug\net10.0\ref\SiSCLOUD.Pos.Domain.dll
+C:\Users\LuchoCroft\AppData\Local\Temp\siscloud-check\SiSCLOUD.Pos.Domain.deps.json
+C:\Users\LuchoCroft\AppData\Local\Temp\siscloud-check\SiSCLOUD.Pos.Domain.dll
+C:\Users\LuchoCroft\AppData\Local\Temp\siscloud-check\SiSCLOUD.Pos.Domain.pdb
+C:\Users\LuchoCroft\AppData\Local\Temp\siscloud-tests\SiSCLOUD.Pos.Domain.deps.json
+C:\Users\LuchoCroft\AppData\Local\Temp\siscloud-tests\SiSCLOUD.Pos.Domain.dll
+C:\Users\LuchoCroft\AppData\Local\Temp\siscloud-tests\SiSCLOUD.Pos.Domain.pdb
+C:\Users\LuchoCroft\AppData\Local\Temp\siscloud-comanda-check\SiSCLOUD.Pos.Domain.deps.json
+C:\Users\LuchoCroft\AppData\Local\Temp\siscloud-comanda-check\SiSCLOUD.Pos.Domain.dll
+C:\Users\LuchoCroft\AppData\Local\Temp\siscloud-comanda-check\SiSCLOUD.Pos.Domain.pdb

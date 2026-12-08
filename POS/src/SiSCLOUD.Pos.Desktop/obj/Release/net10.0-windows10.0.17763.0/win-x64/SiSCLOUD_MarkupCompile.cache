@@ -1,0 +1,20 @@
+﻿SiSCLOUD
+
+
+winexe
+C#
+.cs
+D:\LaBen\SiSCLOUD POS\POS\src\SiSCLOUD.Pos.Desktop\obj\Release\net10.0-windows10.0.17763.0\win-x64\
+SiSCLOUD.Pos.Desktop
+none
+false
+TRACE;RELEASE;NET;NET10_0;NETCOREAPP;WINDOWS;WINDOWS10_0_17763_0;NET5_0_OR_GREATER;NET6_0_OR_GREATER;NET7_0_OR_GREATER;NET8_0_OR_GREATER;NET9_0_OR_GREATER;NET10_0_OR_GREATER;NETCOREAPP1_0_OR_GREATER;NETCOREAPP1_1_OR_GREATER;NETCOREAPP2_0_OR_GREATER;NETCOREAPP2_1_OR_GREATER;NETCOREAPP2_2_OR_GREATER;NETCOREAPP3_0_OR_GREATER;NETCOREAPP3_1_OR_GREATER;WINDOWS10_0_17763_0_OR_GREATER;WINDOWS8_0_OR_GREATER;WINDOWS7_0_OR_GREATER
+D:\LaBen\SiSCLOUD POS\POS\src\SiSCLOUD.Pos.Desktop\App.xaml
+181073522820
+
+271078325352
+242477967973
+ConnectionWindow.xaml;LoginWindow.xaml;MainWindow.xaml;NumericPadWindow.xaml;Themes\PosTheme.xaml;Views\CashView.xaml;Views\CustomerDisplayWindow.xaml;Views\CustomersView.xaml;Views\FamiliesWindow.xaml;Views\PaymentWindow.xaml;Views\PricesView.xaml;Views\ProductsView.xaml;Views\ReportsView.xaml;Views\SaleView.xaml;Views\SettingsView.xaml;Views\StockCountView.xaml;Views\TablesView.xaml;Views\TicketWindow.xaml;
+
+False
+

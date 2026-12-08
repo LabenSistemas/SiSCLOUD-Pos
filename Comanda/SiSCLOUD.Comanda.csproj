@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>SiSCLOUD.Comanda</RootNamespace>
+    <AssemblyName>SiSCLOUD.Comanda</AssemblyName>
+    <ApplicationIcon>..\POS\src\SiSCLOUD.Pos.Desktop\Assets\siscloud.ico</ApplicationIcon>
+    <OutputType>WinExe</OutputType>
+    <Description>Página de comandas para el celular, en la misma red que la caja.</Description>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\POS\src\SiSCLOUD.Pos.Infrastructure\SiSCLOUD.Pos.Infrastructure.csproj" />
+  </ItemGroup>
+</Project>

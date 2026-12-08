@@ -1,0 +1,61 @@
+<UserControl x:Class="SiSCLOUD.Pos.Desktop.Views.StockCountView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:app="clr-namespace:SiSCLOUD.Pos.Desktop"
+             Background="{StaticResource CreamBrush}">
+    <DockPanel Margin="20">
+        <StackPanel DockPanel.Dock="Top" Margin="0,0,0,12">
+            <TextBlock Text="Conteo" Style="{StaticResource PageTitle}"/>
+            <TextBlock Margin="0,4,0,10" TextWrapping="Wrap" Foreground="{StaticResource MutedBrush}"
+                       Text="Escaneá el código o el código de barras, o buscá por nombre. Cada lectura suma 1. El contado también se puede escribir a mano, solo con números. Al procesar, el stock queda igual a lo contado."/>
+            <DockPanel>
+                <Button DockPanel.Dock="Right" Content="Procesar" Style="{StaticResource PrimaryButton}" Width="140" Margin="8,0,0,0" Click="Process_Click"/>
+                <Button DockPanel.Dock="Right" Content="Vaciar" Style="{StaticResource GhostButton}" Width="110" Margin="8,0,0,0" Click="Clear_Click"/>
+                <Button DockPanel.Dock="Right" Content="Sumar" Style="{StaticResource GhostButton}" Width="110" Margin="8,0,0,0" Click="Add_Click"/>
+                <TextBox x:Name="Search" Style="{StaticResource SearchBox}" KeyDown="Search_KeyDown"/>
+            </DockPanel>
+        </StackPanel>
+        <ScrollViewer x:Name="MatchesScroll" DockPanel.Dock="Top" MaxHeight="220" Margin="0,0,0,10" Visibility="Collapsed" VerticalScrollBarVisibility="Auto">
+            <ItemsControl x:Name="Matches">
+                <ItemsControl.ItemTemplate>
+                    <DataTemplate>
+                        <Button Content="{Binding Label}" Style="{StaticResource GhostButton}" HorizontalContentAlignment="Left" Margin="0,0,0,6" Click="Match_Click"/>
+                    </DataTemplate>
+                </ItemsControl.ItemTemplate>
+            </ItemsControl>
+        </ScrollViewer>
+        <TextBlock x:Name="CountText" DockPanel.Dock="Bottom" Margin="0,8,0,0" Foreground="{StaticResource MutedBrush}"/>
+        <DataGrid x:Name="Grid" RowHeight="52" CanUserAddRows="False" CanUserDeleteRows="False" IsReadOnly="True">
+            <DataGrid.Columns>
+                <DataGridTextColumn Header="Código" Binding="{Binding Code}" Width="90"/>
+                <DataGridTextColumn Header="Producto" Binding="{Binding Name}" Width="*"/>
+                <DataGridTextColumn Header="Stock" Binding="{Binding StockText}" Width="90"/>
+                <DataGridTemplateColumn Header="Contado" Width="130">
+                    <DataGridTemplateColumn.CellTemplate>
+                        <DataTemplate>
+                            <TextBox Text="{Binding CountInput, UpdateSourceTrigger=PropertyChanged}"
+                                     app:NumericInput.IsNumeric="True"
+                                     Height="36" Padding="8,4" FontSize="18" FontWeight="SemiBold"
+                                     HorizontalContentAlignment="Right" VerticalAlignment="Center"
+                                     BorderBrush="{StaticResource LineBrush}" Background="White"
+                                     PreviewMouseLeftButtonDown="Count_PreviewMouseDown"
+                                     TextChanged="Count_TextChanged"/>
+                        </DataTemplate>
+                    </DataGridTemplateColumn.CellTemplate>
+                </DataGridTemplateColumn>
+                <DataGridTextColumn Header="Diferencia" Binding="{Binding DifferenceText}" Width="110"/>
+                <DataGridTemplateColumn Header="" Width="210">
+                    <DataGridTemplateColumn.CellTemplate>
+                        <DataTemplate>
+                            <StackPanel Orientation="Horizontal" HorizontalAlignment="Right">
+                                <Button Content="−" Width="44" Height="36" Style="{StaticResource GhostButton}" Click="Minus_Click"/>
+                                <Button Content="+" Width="44" Height="36" Margin="6,0,0,0" Style="{StaticResource GhostButton}" Click="Plus_Click"/>
+                                <Button Content="Quitar" Width="90" Height="36" Margin="6,0,0,0" Style="{StaticResource GhostButton}" Click="Remove_Click"/>
+                            </StackPanel>
+                        </DataTemplate>
+                    </DataGridTemplateColumn.CellTemplate>
+                </DataGridTemplateColumn>
+            </DataGrid.Columns>
+        </DataGrid>
+    </DockPanel>
+</UserControl>
